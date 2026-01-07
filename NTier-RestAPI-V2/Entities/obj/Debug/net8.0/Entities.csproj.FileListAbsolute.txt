@@ -1,0 +1,202 @@
+/Users/Bahadr/Desktop/NTier./Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier./Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier./Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier./Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier. kopya/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier. kopya/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier. kopya/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier. kopya/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier kopyası/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier kopyası/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier kopyası/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier kopyası/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPİ/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/MezuniyetProjesi/NTierWebAPI/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI/NTierWebAPI/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 3/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 4/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 5/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTierWebAPI kopyası 6-Test kopyası/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 2/Entities/obj/Debug/net8.0/ref/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/bin/Debug/net8.0/Entities.deps.json
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/bin/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/bin/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/Entities.csproj.AssemblyReference.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/Entities.AssemblyInfoInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/Entities.AssemblyInfo.cs
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/Entities.csproj.CoreCompileInputs.cache
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/refint/Entities.dll
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/Entities.pdb
+/Users/Bahadr/Desktop/NTier-RestAPI-V2 kopyası 3/Entities/obj/Debug/net8.0/ref/Entities.dll
